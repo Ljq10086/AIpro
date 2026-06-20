@@ -96,12 +96,6 @@ platforms:
     - id: "douyin"
       name: "抖音"
       expected_domain: "douyin.com"
-    - id: "zhihu"
-      name: "知乎"
-      expected_domain: "zhihu.com"
-
-
-
 # ===============================================================
 # 3. 数据源 - RSS 订阅
 #
